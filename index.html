@@ -4,10 +4,37 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
-    <title>gg fk ez</title>
+    <title>Eleons Builds</title>
+    <link rel="preconnect" href="https://www.youtube-nocookie.com" />
     <style>
-      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0c0e16; color: #f4f5ff; font: 700 48px system-ui, sans-serif; }
+      * { box-sizing: border-box; }
+      body { margin: 0; height: 100vh; height: 100dvh; overflow: hidden; background: #0c0e16; color: #f4f5ff; font: 16px system-ui, sans-serif; }
+      button { font: inherit; color: inherit; border: 0; cursor: pointer; }
+      .bait { width: 100%; height: 100%; background: none; display: grid; place-content: center; justify-items: center; gap: 22px; }
+      .bait b { font-size: clamp(34px, 7vw, 64px); font-weight: 800; letter-spacing: -0.02em; }
+      .bait span { padding: 15px 30px; border-radius: 10px; font-size: 19px; font-weight: 650; background: linear-gradient(115deg, #9775ff, #7752e8); }
+      .got { height: 100%; display: flex; flex-direction: column; background: #000; }
+      .got iframe { flex: none; width: 100%; height: 56.25vw; border: 0; }
+      .got p { flex: 1; margin: 0; display: grid; place-items: center; overflow: hidden; background: #ff2b2b; color: #ffee00; font: italic 900 clamp(44px, 15vw, 64px)/1 Impact, system-ui, sans-serif; white-space: nowrap; }
+      .got p span { animation: shake 0.5s infinite alternate ease-in-out; }
+      @media (min-aspect-ratio: 4/3) { .got p { display: none; } .got iframe { height: 100%; } }
+      @keyframes shake { from { transform: rotate(-3deg) scale(0.95); } to { transform: rotate(3deg) scale(1.08); } }
+      @media (prefers-reduced-motion: reduce) { .got p span { animation: none; } }
     </style>
   </head>
-  <body>gg fk ez</body>
+  <body>
+    <button class="bait" type="button"><b>Eleons Builds</b><span>See the best builds</span></button>
+    <script>
+      // Browsers only allow sound after a click, so the click is the trap. The video starts just before the chorus.
+      document.querySelector(".bait").addEventListener("click", () => {
+        document.title = "gg fk ez";
+        document.body.innerHTML = `<div class="got">
+          <p><span>gg fk ez</span></p>
+          <iframe title="GG EZ" allow="autoplay; encrypted-media; fullscreen" referrerpolicy="strict-origin-when-cross-origin"
+            src="https://www.youtube-nocookie.com/embed/kgAVoL49H3M?autoplay=1&playsinline=1&start=40&loop=1&playlist=kgAVoL49H3M"></iframe>
+          <p><span>gg fk ez</span></p>
+        </div>`;
+      });
+    </script>
+  </body>
 </html>
